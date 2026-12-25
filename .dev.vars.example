@@ -1,0 +1,16 @@
+# Cloudflare Workers Secrets / ローカル開発用環境変数テンプレート
+# 本番環境では `npx wrangler secret put <KEY>` で登録してください。
+# ローカル検証時は本ファイルを `.dev.vars` へコピーし、実際の値を設定してください（`.dev.vars` は Git 管理外）。
+
+# チャットログ・体験申込用 GAS との共有シークレット
+LOG_SECRET=replace-with-random-secret
+
+# 管理者コンソール（/admin）認証設定
+ADMIN_PASSPHRASE=replace-with-strong-passphrase
+ADMIN_SESSION_SECRET=replace-with-64char-hex-secret
+ADMIN_TOTP_SECRET=replace-with-base32-totp-secret
+ADMIN_ALLOWED_EMAILS=admin1@example.com,admin2@example.com
+
+# 独立裏方 GAS（FAQ管理・OTP送信）接続情報
+ADMIN_GAS_URL=https://script.google.com/macros/s/YOUR_ADMIN_GAS_DEPLOYMENT_ID/exec
+ADMIN_GAS_SECRET=replace-with-64char-hex-secret

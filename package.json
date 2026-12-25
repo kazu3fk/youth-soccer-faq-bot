@@ -1,0 +1,16 @@
+{
+  "name": "youth-soccer-faq-bot",
+  "version": "1.0.0",
+  "description": "Cloudflare Workers AI + Google Apps Script による少年サッカーチーム向け AI FAQ チャットボット＆管理者コンソール",
+  "main": "worker.js",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "wrangler": "^4.176.0"
+  }
+}

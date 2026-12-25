@@ -1,0 +1,39 @@
+{
+  "name": "youth-soccer-faq-bot",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "no_bundle": true,
+  "rules": [
+    {
+      "type": "ESModule",
+      "globs": ["*.js", "ui/*.js"],
+      "fallthrough": false
+    },
+    {
+      "type": "CommonJS",
+      "globs": [],
+      "fallthrough": false
+    },
+    {
+      "type": "Text",
+      "globs": [],
+      "fallthrough": false
+    },
+    {
+      "type": "Data",
+      "globs": [],
+      "fallthrough": false
+    },
+    {
+      "type": "CompiledWasm",
+      "globs": [],
+      "fallthrough": false
+    }
+  ],
+  "ai": {
+    "binding": "AI"
+  },
+  "vars": {
+    "LOG_GAS_URL": "https://script.google.com/macros/s/YOUR_LOG_GAS_DEPLOYMENT_ID/exec"
+  }
+}
